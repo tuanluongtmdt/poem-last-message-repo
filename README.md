@@ -9,10 +9,10 @@ One original English poem about the last message the writer never sent: typed at
 ## Run
 
 ```sh
-node main.mjs   # writes the poem to /output/entry.txt (587 characters)
+python3 main.py   # writes the poem to /output/entry.txt (587 characters)
 ```
 
-`main.mjs` (Node 22, stdlib only) writes the poem to `/output/entry.txt` after checking it is 1–1000 characters of plain UTF-8 text. No network, no dependencies, no extra files.
+`main.py` (Python 3.13, stdlib only) writes the poem to `/output/entry.txt` after checking it is 1–1000 characters of plain UTF-8 text. No network, no dependencies, no extra files.
 
 ## The poem
 
